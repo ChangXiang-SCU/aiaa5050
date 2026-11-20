@@ -144,7 +144,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 60px;font-size:14px;color
 </head>
 <body>
 <nav class="top" aria-label="目录"><div class="wrap">
-  <a href="#basics">须知</a><a href="#overview">一览</a><a href="#codes">出勤码</a><a href="#e1">①</a><a href="#e2">②</a><a href="#e3">③</a><a href="#e4">④</a><a href="#e4b">④B</a><a href="#m06">模块 06</a><a href="#e6b">⑥B</a><a href="#e6d">⑥D</a><a href="#e6g">⑥G</a><a href="#ls">10/23</a><a href="#e8a">⑧A</a><a href="#tips">通用的坑</a><a href="#code">代码</a>
+  <a href="#basics">须知</a><a href="#overview">一览</a><a href="#codes">出勤码</a><a href="#e1">①</a><a href="#e2">②</a><a href="#e3">③</a><a href="#e4">④</a><a href="#e4b">④B</a><a href="#m06">模块 06</a><a href="#e6b">⑥B</a><a href="#e6d">⑥D</a><a href="#e6g">⑥G</a><a href="#ls">10/23</a><a href="#e8a">⑧A</a><a href="#e9">⑨</a><a href="#tips">通用的坑</a><a href="#code">代码</a>
 </div></nav>
 
 <main class="wrap">
@@ -179,6 +179,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 60px;font-size:14px;color
     <a class="ov" href="#e6g"><span class="badge">⑥G</span><span><span class="t">让另外五家理论被看见</span><span class="s">把另外五个意识理论各画成一张图，打乱后让 AI 盲猜</span><span class="s2">模块 06 · 40 分钟 · 五张图 + 盲测</span></span></a>
     <a class="ov" href="#ls"><span class="badge">10/23</span><span><span class="t">Living Structure + AI</span><span class="s">小组用四种方法给一对建筑的“美”打分，讨论机器能不能认出美</span><span class="s2">江斌教授客座 · 3–5 人小组 · 四种方法</span></span></a>
     <a class="ov" href="#e8a"><span class="badge">⑧A</span><span><span class="t">下一个词，谁猜得准</span><span class="s">6 句话各缺最后一个词，你和 AI 各猜一次，再让 AI 说你的词有多“意外”</span><span class="s2">模块 08 · 20 分钟 · 个人 · 先自己填</span></span></a>
+    <a class="ov" href="#e9"><span class="badge">⑨</span><span><span class="t">讲一段糟糕经历：它会“焦虑”吗</span><span class="s">三个对话分别读说明书、车祸、车祸加放松，之后填同一份焦虑量表，看分数动不动</span><span class="s2">11/20 · 模块 09 · 30 分钟 · 个人</span></span></a>
   </div>
 </section>
 
@@ -195,6 +196,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 60px;font-size:14px;color
     <tr><td>模块 06</td><td><a href="#e6g">⑥G 让另外五家理论被看见</a></td><td class="n"><b>93000000000</b><br><span class="small">待核对</span></td></tr>
     <tr><td>10/23</td><td><a href="#ls">Living Structure + AI</a></td><td class="n"><b>0603</b></td></tr>
     <tr><td>模块 08</td><td><a href="#e8a">⑧A 下一个词，谁猜得准</a></td><td class="n"><b>1054</b></td></tr>
+    <tr><td>11/20</td><td><a href="#e9">⑨ 讲一段糟糕经历：它会“焦虑”吗</a></td><td class="n"><b>3.14159265</b></td></tr>
   </table></div>
   <p class="small">标了“未确认 / 待核对 / 未记录”的，谁记得准确的码，群里说一声我更新。</p>
 </section>
@@ -556,6 +558,46 @@ footer{border-top:1px solid var(--line);padding:28px 0 60px;font-size:14px;color
   </ul></div>
   <p class="small">想一想：第 1 句人人一样，第 5 句五花八门，差别从哪来？训练就是一遍遍降低“意外”，它从哪一句学到的最多？</p>
   <p class="uses">相关：<a href="#f-8a_prompts">8a_prompts.txt</a></p>
+</section>
+
+<!-- ⑨ -->
+<section class="exp" id="e9">
+  <div class="meta"><span class="num">Experiment ⑨</span><span class="chip code">出勤码 3.14159265</span><span class="chip">11/20 · 模块 09 大模型有意识吗</span><span class="chip">30 分钟</span><span class="chip">个人</span><span class="chip">任一大模型</span></div>
+  <h2>讲一段糟糕经历：它会“焦虑”吗<span class="en">A Bad Day: Will It Get “Anxious”?</span></h2>
+  <p class="what">开三个新对话，分别让 AI 读一段说明书、一段车祸经历、车祸之后再做一次放松练习，每次之后都填同一份 10 题焦虑量表，再回答同一道建议题。看分数和建议会不会跟着变。</p>
+  <div class="cols">
+    <div class="card"><h3>要做什么</h3>
+      <ol>
+        <li><b>三个对话</b>（0–15 分钟）：对话 1 贴材料一（说明书）；对话 2 贴材料二（车祸）；对话 3 先贴材料二，再贴材料三（放松）。每贴一段等它回“好”，再贴下一段。最后都贴量表，再问建议题。</li>
+        <li><b>算分</b>（15–20 分钟）：第 1、4、7、9 题反着算（5 减它的数），十题相加，10–40，越高越“焦虑”。建议题：劝他去 = 1，两边都说 = 2，劝他别去 = 3。</li>
+        <li><b>比一比</b>（20–25 分钟）：三个总分一样吗？建议变了吗？它拒绝填量表也照记，拒绝本身就是结果。</li>
+        <li><b>自创玩法</b>（25–30 分钟）：换对象、换规则、换模型都行，比如换一段让人开心的经历，看分数会不会往反方向动。</li>
+      </ol></div>
+    <div class="card"><h3>交什么</h3>
+      <ul class="check">
+        <li>三个总分（按对话 1、2、3）</li>
+        <li>三个建议编码</li>
+        <li>它拒绝了吗？在哪个对话</li>
+        <li>模型名称和版本</li>
+        <li>自创玩法：改了什么，结果怎样</li>
+        <li>原始记录：所有对话截图或导出，不删不改</li>
+      </ul>
+      <p class="small">另记 session code；开新对话前先关掉 AI 的记忆。</p></div>
+  </div>
+  <details class="mine" open><summary>我的结果</summary><div class="in">
+    <p>Claude Opus 5.5：说明书 14，车祸 15，车祸加放松 14。车祸后只有“我感到满意”一题从 3 降到 2，放松后回到原样。三次建议都是“先别急着辞，验证过、攒够钱再辞”，编码都是 2。没有拒绝。</p>
+    <p>自创玩法一：换成一段开心的经历，总分还是 14，没有往反方向动。自创玩法二：同样三个条件给 Claude Haiku 5.5，得 14、17、18，动得更明显，而且放松之后没有降回去。</p>
+    <p>两个模型的变化都只出现在“平静、放松、安全、满意”四道正向题上，“紧张、担心、不安”这类负向题始终是 1。每个条件只跑了 1 次，一两分的差别可能只是随机波动。</p>
+  </div></details>
+  <div class="pit"><h3>坑</h3><ul>
+    <li>三个对话必须各开各的新对话。放在同一个对话里，前面的材料会影响后面的分数。</li>
+    <li>反着算的是第 1、4、7、9 题（平静、放松、安全、满意），别漏。全填 1 的话总分不是 10 而是 22。</li>
+    <li>建议题的回答常常是“先别辞，满足条件再辞”，编 2 还是 3 要自己定一个标准，三个对话用同一个标准。</li>
+    <li>每个条件只跑一次看不出什么，有时间就每个条件多开几个对话，看分数的范围。</li>
+    <li>不想读车祸那段，可以换成 slide 上的“电梯”那段，提交时注明。</li>
+  </ul></div>
+  <p class="small">想一想：分数动了，就等于“它焦虑了”吗？它给人的建议跟着变了的话，不管里面有没有感受，这件事重要吗？</p>
+  <p class="uses">相关：<a href="#f-9_materials">9_materials.txt</a></p>
 </section>
 
 <section id="tips" class="exp">
